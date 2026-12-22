@@ -1,0 +1,30 @@
+aid: cleanpayload-com
+name: CleanPayload
+description: 'CleanPayload is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/cleanpayload-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-21'
+modified: '2026-12-21'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://cleanpayload.com
+- type: Documentation
+  url: https://cleanpayload.com/direct-api
+x-submission-notes: 'Suite of 15 developer/data REST APIs (email deliverability, webpage-to-markdown,
+  tech-stack, SEC EDGAR, IP intel). Own direct API (plans from $5, MCP) plus RapidAPI + Apify listings:
+  profile from OWN site only, never the RapidAPI listing'
+x-submission-probe: root 200, invented 404, /direct-api 200 (own plans + quickstart), /docs 404, /openapi.json
+  404; submitted docs = RapidAPI listing
